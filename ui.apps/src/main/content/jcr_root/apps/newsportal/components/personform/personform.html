@@ -1,0 +1,33 @@
+<!-- personform.html -->
+<div class="np-personform">
+  <!-- The form uses multipart since it contains a file -->
+  <form id="newsportal-person-form" method="post" enctype="multipart/form-data" action="/bin/newsportal/personformsubmit">
+    <div>
+      <label for="np-name">Name *</label>
+      <input id="np-name" name="name" type="text" required />
+    </div>
+
+    <div>
+      <label for="np-age">Age *</label>
+      <input id="np-age" name="age" type="number" min="0" required />
+    </div>
+
+    <div>
+      <label for="np-address">Address</label>
+      <textarea id="np-address" name="address" rows="4"></textarea>
+    </div>
+
+    <div>
+      <label for="np-image">Image</label>
+      <input id="np-image" name="image" type="file" accept="image/*" />
+    </div>
+
+    <div>
+      <button type="submit">Submit</button>
+    </div>
+
+    <div id="np-form-status" aria-live="polite"></div>
+  </form>
+</div>
+<!-- include clientlib category for JS -->
+<sly data-sly-resource="${'clientlibs/newsportal.personform' @ resourceType='granite/ui/components/coral/foundation/container'}"></sly>

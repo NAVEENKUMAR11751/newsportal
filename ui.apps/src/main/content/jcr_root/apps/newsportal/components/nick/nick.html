@@ -1,0 +1,12 @@
+<sly>${properties.text}</sly>
+
+<sly data-sly-use.model="com.naveen.newsportal.core.models.NickModel1"/>
+
+	<h1>${model.text}</h1>
+    
+  <div class="nicky" data-sly-list.test="${model.nickmulti}">
+    <h1>${test.lname}</h1>
+    <h1>${test.fname}</h1>
+    <h1>${test.desc}</h1>
+    <img src="${test.image}" alt="no image">
+  </div>

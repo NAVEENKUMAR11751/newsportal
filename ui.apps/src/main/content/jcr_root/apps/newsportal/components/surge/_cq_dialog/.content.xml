@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Surge Detail's "
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <name
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                fieldLabel="Name"
+                name="./name"/>
+            <empid
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                fieldLabel="EMP ID"
+                name="./empid"/>
+            <gender
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                fieldLabel="Gender"
+                name="./gender"
+                required="{Boolean}true">
+                <items jcr:primaryType="nt:unstructured">
+                    <male
+                        jcr:primaryType="nt:unstructured"
+                        text="Male"
+                        value="male"/>
+                    <female
+                        jcr:primaryType="nt:unstructured"
+                        text="female"
+                        value="female"/>
+                    <others
+                        jcr:primaryType="nt:unstructured"
+                        text="Others"
+                        value="others"/>
+                </items>
+            </gender>
+            <number
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                fieldLabel="Phone Number"
+                name="./number"/>
+            <age
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                fieldLabel="Age"
+                name="./age"/>
+        </items>
+    </content>
+</jcr:root>

@@ -1,0 +1,11 @@
+<sly data-sly-use.model="com.naveen.newsportal.core.models.NaveenModel" />
+
+<div class="freedomfighter">
+    <sly data-sly-list.item="${model.detailsm}">
+        <div class="item">
+            <img src="${item.image @ context='uri'}" alt="${item.text}" />
+            <h3>${item.text}</h3>
+            <p>${item.desc}</p>
+        </div>
+    </sly>
+</div>

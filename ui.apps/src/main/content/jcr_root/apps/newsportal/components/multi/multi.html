@@ -1,0 +1,9 @@
+<sly data-sly-use.model="com.naveen.newsportal.core.models.NickModel" />
+
+<h1>${model.text}</h1>
+
+<div data-sly-list.item="${model.multi}">
+    <h2>${item.fname} ${item.lname}</h2>
+    <p>${item.desc}</p>
+    <img src="${item.image}" alt="${item.fname}" />
+</div>
